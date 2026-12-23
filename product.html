@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equipment Catalog | ElectroPower</title>
+    <meta name="description" content="Browse ElectroPower's specialized industrial catalog featuring leading brands: ETNA, BELLIN, Investa, FPZ, ROTOFLUID, and GÜCÜM.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <svg class="logo-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="3"></circle>
+                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                </svg>
+                Electro<span>Power</span>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="product.html" style="color: var(--accent-red);">Products</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="dark-mode-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">🌙</button>
+                <button id="open-quote-btn" class="btn-primary">
+                    Quote Request (<span id="quote-count">0</span>)
+                </button>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">☰</button>
+        </div>
+    </header>
+
+    <div class="filter-wrapper">
+        <div class="container">
+            <div class="filter-group">
+                <span class="filter-title">Category:</span>
+                <div class="filter-pills" id="category-filters">
+                    <button class="filter-pill active" data-filter="all">All Systems</button>
+                    <button class="filter-pill" data-filter="pumps">Pumps</button>
+                    <button class="filter-pill" data-filter="blowers">Blowers</button>
+                    <button class="filter-pill" data-filter="fire">Fire Systems</button>
+                </div>
+            </div>
+            <div class="filter-group" style="margin-top: 15px;">
+                <span class="filter-title">Brand:</span>
+                <div class="filter-pills" id="brand-filters">
+                    <button class="filter-pill active" data-filter="all">All Brands</button>
+                    <button class="filter-pill" data-filter="etna">ETNA</button>
+                    <button class="filter-pill" data-filter="bellin">BELLIN</button>
+                    <button class="filter-pill" data-filter="investa">Investa</button>
+                    <button class="filter-pill" data-filter="fpz">FPZ</button>
+                    <button class="filter-pill" data-filter="rotofluid">ROTOFLUID</button>
+                    <button class="filter-pill" data-filter="gucum">GÜCÜM</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="container">
+            <h1 class="section-title text-center" style="margin-bottom: 40px;">Our Industrial Equipment</h1>
+            
+            <div class="grid-3" id="catalog-grid">
+                
+                <div class="card product-card flex-col" data-category="fire" data-brand="etna">
+                    <img src="assets/img/product-2.jpg" alt="Fire Fighting Set" class="product-img" loading="lazy">
+                    <div class="product-content">
+                        <h3 class="product-name">Fire Fighting Pump Set</h3>
+                        <ul class="product-specs-list">
+                            <li><strong>Brand:</strong> ETNA</li>
+                            <li><strong>Certifications:</strong> UL Listed, FM, NFPA</li>
+                            <li><strong>Application:</strong> Fire Protection Systems</li>
+                        </ul>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-secondary dwn-data w-100">Download Datasheet</button>
+                        <button class="btn-outline add-to-req w-100" data-id="1" data-name="Fire Fighting Set" data-brand="ETNA">Add to Request</button>
+                    </div>
+                </div>
+
+                <div class="card product-card flex-col" data-category="pumps" data-brand="bellin">
+                    <img src="assets/img/product-1.jpg" alt="Mono Pumps" class="product-img" loading="lazy">
+                    <div class="product-content">
+                        <h3 class="product-name">Progressing Cavity Pump</h3>
+                        <ul class="product-specs-list">
+                            <li><strong>Brand:</strong> BELLIN</li>
+                            <li><strong>Origin:</strong> Made in Italy</li>
+                            <li><strong>Features:</strong> Robust Shaft Seals, Mono-block</li>
+                        </ul>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-secondary dwn-data w-100">Download Datasheet</button>
+                        <button class="btn-outline add-to-req w-100" data-id="2" data-name="Mono Pumps" data-brand="BELLIN">Add to Request</button>
+                    </div>
+                </div>
+
+                <div class="card product-card flex-col" data-category="pumps" data-brand="investa">
+                    <img src="assets/img/product-1.jpg" alt="Hot Thermal Oil Pumps" class="product-img" loading="lazy">
+                    <div class="product-content">
+                        <h3 class="product-name">Hot Thermal Oil Pump</h3>
+                        <ul class="product-specs-list">
+                            <li><strong>Brand:</strong> Investa</li>
+                            <li><strong>Origin:</strong> Made in India</li>
+                            <li><strong>Application:</strong> High-Temperature Fluids</li>
+                        </ul>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-secondary dwn-data w-100">Download Datasheet</button>
+                        <button class="btn-outline add-to-req w-100" data-id="3" data-name="Hot Thermal Oil Pumps" data-brand="Investa">Add to Request</button>
+                    </div>
+                </div>
+
+                <div class="card product-card flex-col" data-category="blowers" data-brand="fpz">
+                    <img src="assets/img/product-12.jpg" alt="Side Channel Blower" class="product-img" loading="lazy">
+                    <div class="product-content">
+                        <h3 class="product-name">Side Channel Blower</h3>
+                        <ul class="product-specs-list">
+                            <li><strong>Brand:</strong> FPZ</li>
+                            <li><strong>Origin:</strong> Made in Italy</li>
+                            <li><strong>Application:</strong> Air & Gas Handling</li>
+                        </ul>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-secondary dwn-data w-100">Download Datasheet</button>
+                        <button class="btn-outline add-to-req w-100" data-id="4" data-name="Side Channel Blower" data-brand="FPZ">Add to Request</button>
+                    </div>
+                </div>
+
+                <div class="card product-card flex-col" data-category="pumps" data-brand="rotofluid">
+                    <img src="assets/img/product-6.jpg" alt="Gear Pump FTRBJ" class="product-img" loading="lazy">
+                    <div class="product-content">
+                        <h3 class="product-name">Gear Pump FTRBJ (Double Jacket)</h3>
+                        <ul class="product-specs-list">
+                            <li><strong>Brand:</strong> ROTOFLUID</li>
+                            <li><strong>Origin:</strong> Made in India</li>
+                            <li><strong>Application:</strong> Heated Viscous Fluid Transfer</li>
+                        </ul>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-secondary dwn-data w-100">Download Datasheet</button>
+                        <button class="btn-outline add-to-req w-100" data-id="5" data-name="Gear Pump FTRBJ" data-brand="ROTOFLUID">Add to Request</button>
+                    </div>
+                </div>
+
+                <div class="card product-card flex-col" data-category="pumps" data-brand="rotofluid">
+                    <img src="assets/img/product-4.jpg" alt="Gear Pump FTSS" class="product-img" loading="lazy">
+                    <div class="product-content">
+                        <h3 class="product-name">Gear Pump FTSS (Stainless Steel)</h3>
+                        <ul class="product-specs-list">
+                            <li><strong>Brand:</strong> ROTOFLUID</li>
+                            <li><strong>Origin:</strong> Made in India</li>
+                            <li><strong>Features:</strong> High Corrosion Resistance</li>
+                        </ul>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-secondary dwn-data w-100">Download Datasheet</button>
+                        <button class="btn-outline add-to-req w-100" data-id="6" data-name="Gear Pump FTSS" data-brand="ROTOFLUID">Add to Request</button>
+                    </div>
+                </div>
+
+                <div class="card product-card flex-col" data-category="pumps" data-brand="rotofluid">
+                    <img src="assets/img/product-8.jpg" alt="Gear Pump FT" class="product-img" loading="lazy">
+                    <div class="product-content">
+                        <h3 class="product-name">Gear Pump FT (Cast Iron)</h3>
+                        <ul class="product-specs-list">
+                            <li><strong>Brand:</strong> ROTOFLUID</li>
+                            <li><strong>Origin:</strong> Made in India</li>
+                            <li><strong>Application:</strong> Heavy-Duty Viscous Fluids</li>
+                        </ul>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-secondary dwn-data w-100">Download Datasheet</button>
+                        <button class="btn-outline add-to-req w-100" data-id="7" data-name="Gear Pump FT" data-brand="ROTOFLUID">Add to Request</button>
+                    </div>
+                </div>
+
+                <div class="card product-card flex-col" data-category="pumps" data-brand="gucum">
+                    <img src="assets/img/product-11.jpg" alt="Gücüm Vacuum Pumps" class="product-img" loading="lazy">
+                    <div class="product-content">
+                        <h3 class="product-name">Vacuum Pumps (Full Range)</h3>
+                        <ul class="product-specs-list">
+                            <li><strong>Brand:</strong> GÜCÜM</li>
+                            <li><strong>Origin:</strong> Made in Turkey</li>
+                            <li><strong>Application:</strong> Industrial Vacuum Systems</li>
+                        </ul>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-secondary dwn-data w-100">Download Datasheet</button>
+                        <button class="btn-outline add-to-req w-100" data-id="9" data-name="Vacuum Pumps Range" data-brand="GÜCÜM">Add to Request</button>
+                    </div>
+                </div>
+
+                <div class="card product-card flex-col" data-category="pumps" data-brand="gucum">
+                    <img src="assets/img/product-10.jpg" alt="Single Stage Vacuum Pump" class="product-img" loading="lazy">
+                    <div class="product-content">
+                        <h3 class="product-name">Vacuum Pump (Single Stage)</h3>
+                        <ul class="product-specs-list">
+                            <li><strong>Brand:</strong> GÜCÜM</li>
+                            <li><strong>Origin:</strong> Made in Turkey</li>
+                            <li><strong>Features:</strong> Single Stage Operation</li>
+                        </ul>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-secondary dwn-data w-100">Download Datasheet</button>
+                        <button class="btn-outline add-to-req w-100" data-id="10" data-name="Vacuum Pump Single Stage" data-brand="GÜCÜM">Add to Request</button>
+                    </div>
+                </div>
+
+                <div class="card product-card flex-col" data-category="pumps" data-brand="gucum">
+                    <img src="assets/img/product-3.jpg" alt="Mono Block Vacuum Pump" class="product-img" loading="lazy">
+                    <div class="product-content">
+                        <h3 class="product-name">Vacuum Pump (Mono Block)</h3>
+                        <ul class="product-specs-list">
+                            <li><strong>Brand:</strong> GÜCÜM</li>
+                            <li><strong>Origin:</strong> Made in Turkey</li>
+                            <li><strong>Features:</strong> Flange Connection</li>
+                        </ul>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-secondary dwn-data w-100">Download Datasheet</button>
+                        <button class="btn-outline add-to-req w-100" data-id="11" data-name="Vacuum Pump Mono Block Flange" data-brand="GÜCÜM">Add to Request</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div id="quote-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-modal">&times;</span>
+            <h2>Request for Quotation (RFQ)</h2>
+            <div id="quote-items"></div>
+            <form id="rfq-form">
+                <input type="text" id="cust-name" placeholder="Full Name" required>
+                <input type="text" id="cust-company" placeholder="Company Name" required>
+                <input type="tel" id="cust-phone" placeholder="Phone Number" required>
+                <textarea id="cust-notes" rows="3" placeholder="Additional Notes / Specifications..."></textarea>
+                <button type="submit" class="btn-primary w-100">Send Request via WhatsApp</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2026 ElectroPower. All rights reserved. Industrial Grade Solutions.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
